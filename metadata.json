@@ -1,0 +1,6 @@
+{
+  "name": "MetricPulse AI",
+  "description": "Executive B2B SaaS analytics dashboard for revenue, conversion, channel mix, and client activity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
